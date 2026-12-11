@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230" role="img" aria-labelledby="title description">
+  <title id="title">Egbe Lab</title>
+  <desc id="description">Studies and experiments. An illustrated trace of successive runs appears against a dotted background.</desc>
+  <defs>
+    <linearGradient id="cover" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1b1c2e"/>
+      <stop offset=".58" stop-color="#20223e"/>
+      <stop offset="1" stop-color="#30365f"/>
+    </linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".85" fill="#aeb6fa" opacity=".34"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".35" stop-color="black"/>
+      <stop offset=".78" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-mask"><rect width="1080" height="230" fill="url(#grid-fade)"/></mask>
+    <clipPath id="frame"><rect width="1080" height="230" rx="14"/></clipPath>
+    <linearGradient id="trace" x2="1" y2="0">
+      <stop stop-color="#8190e9"/>
+      <stop offset="1" stop-color="#d1d8ff"/>
+    </linearGradient>
+    <linearGradient id="trace-fill" x2="0" y2="1">
+      <stop stop-color="#8999ff" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#8999ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="230" fill="url(#cover)"/>
+    <rect width="1080" height="230" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+      <text x="54" y="130" fill="#fafaff" font-size="94" font-weight="600" letter-spacing="-5">Egbe<tspan fill="#93a0ff">.</tspan><tspan dx="13" fill="#c6cdff" font-weight="300">Lab</tspan></text>
+      <text x="59" y="179" fill="#d2d5e9" font-size="30">Studies &amp; experiments</text>
+    </g>
+    <!-- A schematic trace, not data from a particular study. -->
+    <path d="m568 164 49-20 45 9 47-34 46 12 48-38 46 18 46-37 47 15 62-35v141H568Z" fill="url(#trace-fill)"/>
+    <path d="m568 164 49-20 45 9 47-34 46 12 48-38 46 18 46-37 47 15 62-35" fill="none" stroke="url(#trace)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#282d50" stroke="#adbbff" stroke-width="2.25">
+      <circle cx="617" cy="144" r="4"/>
+      <circle cx="709" cy="119" r="4"/>
+      <circle cx="803" cy="93" r="4"/>
+      <circle cx="895" cy="74" r="4"/>
+    </g>
+    <circle cx="1004" cy="54" r="18" fill="#aab7ff" opacity=".09"/>
+    <circle cx="1004" cy="54" r="11" fill="#aab7ff" opacity=".23"/>
+    <circle cx="1004" cy="54" r="5" fill="#dee4ff"/>
+  </g>
+</svg>

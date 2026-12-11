@@ -1,4 +1,4 @@
-# ![Egbe Lab — Studies and experiments](assets/readme/egbe-lab.svg)
+# ![Egbe Lab — Studies and experiments](assets/readme/egbe-lab-banner.svg)
 
 [![Egbe.ai](assets/readme/company.svg)](https://egbe.ai/)
 [![Egbe on LinkedIn](assets/readme/linkedin.svg)](https://www.linkedin.com/company/egbe-ai/)
