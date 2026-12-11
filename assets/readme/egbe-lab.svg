@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230" role="img" aria-labelledby="title description">
+  <title id="title">Egbe Lab</title>
+  <desc id="description">Studies and experiments. A stack of revision sheets carries the Egbe mark.</desc>
+  <defs>
+    <linearGradient id="cover" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1b1c2e"/>
+      <stop offset=".58" stop-color="#20223e"/>
+      <stop offset="1" stop-color="#30365f"/>
+    </linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".85" fill="#aeb6fa" opacity=".34"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".35" stop-color="black"/>
+      <stop offset=".78" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-mask"><rect width="1080" height="230" fill="url(#grid-fade)"/></mask>
+    <clipPath id="frame"><rect width="1080" height="230" rx="14"/></clipPath>
+    <path id="sheet" d="M0 0h234l19 18v132H0Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="230" fill="url(#cover)"/>
+    <rect width="1080" height="230" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+      <text x="54" y="130" fill="#fafaff" font-size="94" font-weight="600" letter-spacing="-5">Egbe<tspan fill="#93a0ff">.</tspan><tspan dx="13" fill="#c6cdff" font-weight="300">Lab</tspan></text>
+      <text x="59" y="179" fill="#d2d5e9" font-size="30">Studies &amp; experiments</text>
+    </g>
+    <!-- Offset sheets echo the successive versions of a working document. -->
+    <g transform="matrix(.96,-.27,.61,.48,640,149)" stroke-linejoin="round" stroke-width="1.6">
+      <use href="#sheet" fill="#272b4d" stroke="#656eab"/>
+      <g transform="translate(9 -14)"><use href="#sheet" fill="#2b3056" stroke="#747fbf"/></g>
+      <g transform="translate(18 -28)"><use href="#sheet" fill="#373e70" stroke="#8491da"/></g>
+      <g transform="translate(27 -42)"><use href="#sheet" fill="#4a5495" stroke="#a3aef1"/></g>
+      <g transform="translate(36 -56)"><use href="#sheet" fill="#6472bd" stroke="#c1caff"/></g>
+      <g transform="translate(45 -70)">
+        <use href="#sheet" fill="#e1e5ff" stroke="#f4f5ff"/>
+        <path d="M234 0v18h19" fill="#a5b0ee" stroke="#b3bcea"/>
+        <!-- Mark from egbe.ai/favicon.svg. -->
+        <g transform="translate(18 16) scale(1.05)">
+          <rect width="32" height="32" rx="7" fill="#1b1c2e"/>
+          <path d="M8 8h12v3.2h-8.4v3.3h7.4v3.1h-7.4v3.2H20V24H8z" fill="#fff"/>
+          <circle cx="23.4" cy="22.1" r="2.1" fill="#7d8cff"/>
+        </g>
+        <path d="M19 68h214" stroke="#a6afd8"/>
+        <path d="M19 84h86m-86 11h71m-71 11h91m-91 11h62" stroke="#919cc9" stroke-width="3"/>
+        <path d="M145 118h76m-76-17h76m-76-17h76" stroke="#bdc5e8"/>
+        <path d="m145 115 13-9 12 3 14-14 11 2 15-14 12-4" fill="none" stroke="#5364cd" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>

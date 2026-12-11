@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28">
+  <title>101 snapshots</title>
+  <rect x=".5" y=".5" width="131" height="27" rx="6" fill="#eceefd" stroke="#b5bee9"/>
+  <g stroke="#4153a9" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <path d="m11 10 7-3 7 3-7 3z M11 14l7 3 7-3 M11 18l7 3 7-3"/>
+  </g>
+  <text x="33" y="18.5" fill="#303765" font-family="Arial, sans-serif" font-size="13" font-weight="bold">101 snapshots</text>
+</svg>
