@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="91" height="28" viewBox="0 0 91 28">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="28" viewBox="0 0 94 28">
   <title>LinkedIn</title>
-  <rect x=".5" y=".5" width="90" height="27" rx="6" fill="#25263a" stroke="#525469"/>
-  <text x="12" y="18.5" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LinkedIn</text>
-  <path d="M74 18l9-9m-7 0h7v7" fill="none" stroke="#b8c2ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x=".5" y=".5" width="93" height="27" rx="6" fill="#25263a" stroke="#525469"/>
+  <svg x="11" y="6" width="16" height="16" viewBox="0 0 24 24">
+    <rect x="1" y="1" width="22" height="22" fill="#fff"/>
+    <path fill="#0a66c2" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.78C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.78 24h20.44c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+  </svg>
+  <text x="35" y="18.5" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">LinkedIn</text>
 </svg>

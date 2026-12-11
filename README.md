@@ -4,7 +4,7 @@
 [![Egbe on LinkedIn](assets/readme/linkedin.svg)](https://www.linkedin.com/company/egbe-ai/)
 [![Egbe on X](assets/readme/x.svg)](https://x.com/Egbe_ai)
 [![Egbe Blog](assets/readme/blog.svg)](https://egbe.ai/blog/)
-[![Read the article draft](assets/readme/article.svg)](studies/one-plan-100-codex-runs/article/README.md)
+
 [![Browse all 101 plan snapshots](assets/readme/snapshots.svg)](studies/one-plan-100-codex-runs/data/planner-history/)
 
 At Egbe, we build tools for people who run businesses with AI agents. Here we share studies from that work, with the prompts, revision histories, and measurements behind our findings.
