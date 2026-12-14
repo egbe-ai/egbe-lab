@@ -13,12 +13,13 @@ At Egbe, we build tools for people who run businesses with AI agents. Here we sh
 
 ### One Plan, 100 Codex Runs
 
-What happens when an agent gets one more chance to improve the same plan? We gave Codex a plan for a European Portuguese learning app. Each fresh session received the latest draft and the same request for one substantial improvement. Across 100 attempts, Codex made 98 edits. In 64 of them, a single improvement touched all five sections.
+We asked Codex to improve the same product plan 100 times. It shortened a test from seven turns to three and found ways to check whether a learner could handle an unfamiliar order in a café. By draft 100 the plan ran to **51,012 words**. The team still had to decide what to ship first.
 
-On run 57, Codex simplified a two-stage assessment into one conversation. It also wrote instructions for learners already halfway through the old assessment. That version had existed only in a draft. The instructions survived all the way to run 100. [Revision 57](studies/one-plan-100-codex-runs/data/planner-history/057.md) · [Final plan](studies/one-plan-100-codex-runs/data/planner-history/100.md)
+The plan grew by 42,315 words after draft 20. The Implementation section accounted for 51.7% of that growth. Codex gave the scope of the first release **2 out of 4 at every review where it applied**. The prompt asked for a better learning experience and left the release decision open.
 
-[![64 of 98 edits touched all five sections. The median number of words per nonempty line rose from 27 to 127.](studies/one-plan-100-codex-runs/article/structure.png)](studies/one-plan-100-codex-runs/article/runs.tsv)
+[![Word counts from the 101 English snapshots and six ratings at the ten reviewed drafts.](studies/one-plan-100-codex-runs/article/growth-and-ratings.png)](studies/one-plan-100-codex-runs/article/README.md)
 
-- **Read the study.** The article draft follows the decisions that persisted, changed, or resurfaced across revisions. [Article draft and figures](studies/one-plan-100-codex-runs/article/README.md)
-- **Trace a revision.** Read the prompt and the one-line entry for each attempt, then open the corresponding plan. [Run log and prompt](studies/one-plan-100-codex-runs/data/RUNS.MD) · [All 101 snapshots, including the baseline](studies/one-plan-100-codex-runs/data/planner-history/)
-- **Inspect the results.** The archive contains English translations. The per-run measurements use the original Russian plans. [Run-by-run measurements](studies/one-plan-100-codex-runs/article/runs.tsv) · [Analysis through run 100](studies/one-plan-100-codex-runs/data/ANALYSIS-100.MD)
+- [Read the findings and reproduce the charts](studies/one-plan-100-codex-runs/article/README.md)
+- [Follow the café example through the study](studies/one-plan-100-codex-runs/README.md)
+- [Check the prompt and all 100 attempts](studies/one-plan-100-codex-runs/data/RUNS.MD)
+- [Download the measurements by draft](studies/one-plan-100-codex-runs/article/by-draft.tsv)

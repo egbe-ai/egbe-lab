@@ -1,0 +1,2 @@
+# Empty last fields in the baseline are meaningful TSV delimiters.
+*.tsv whitespace=-blank-at-eol

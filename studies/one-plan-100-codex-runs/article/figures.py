@@ -57,29 +57,29 @@ def structure(rows, edits):
     for n in [0,100]:
         v=float(rows[n]["median_words_line"])
         b.scatter(n,v,s=33,color=TEAL,zorder=3)
-        b.annotate(f"{v:g}",(n,v),xytext=(5 if n==0 else -2,8),ha="left" if n==0 else "right",
+        b.annotate(f"{v:g}",(n,v),xytext=(9,-2) if n==0 else (-2,8),ha="left" if n==0 else "right",
                    textcoords="offset points",weight="bold")
-    b.set(xlim=(-2,102),ylim=(0,150),yticks=[0,50,100,150],xticks=[0,25,50,75,100],
+    b.set(xlim=(-2,102),ylim=(0,200),yticks=[0,50,100,150,200],xticks=[0,25,50,75,100],
           xlabel="Run number",ylabel="Words per nonempty line (median)")
     b.set_title("How dense was the Markdown?",loc="left",pad=12,fontsize=13.5)
     for ax in (a,b):
         ax.grid(axis="y",color=GRID)
         ax.set_axisbelow(True)
-    save(fig,"structure.png","Source: 101 Russian snapshots. The left panel excludes two failed runs. Markdown line breaks come from the source files.")
+    save(fig,"structure.png","Based on 101 snapshots. The left panel excludes two failed runs. Markdown line breaks come from the source files.")
 
 
 def retention(rows, edits):
     fig,(a,b)=plt.subplots(1,2,figsize=(11.6,4.9))
     fig.subplots_adjust(left=.095,right=.965,top=.695,bottom=.22,wspace=.31)
     heading(fig,"How much wording survives the next edit?",
-            "Each fragment is ten consecutive words. Overlapping fragments are counted in their original language.")
+            "Each fragment is ten consecutive words. Overlapping fragments are counted within each line of the English text.")
     qlabels=["1–25","26–50","51–75","76–100"]
     loss=[100*median(1-float(r["old_retained_10"]) for r in edits if 25*i < int(r["run"]) <= 25*(i+1))
           for i in range(4)]
     a.bar(qlabels,loss,width=.62,color=RUST)
     for i,val in enumerate(loss):
         a.text(i,val+.12,f"{val:.1f}%",ha="center",weight="bold")
-    a.set(ylim=(0,8),yticks=[0,2,4,6,8],xlabel="Runs grouped in quarters",ylabel="Previous fragments missing")
+    a.set(ylim=(0,10),yticks=[0,2,4,6,8,10],xlabel="Runs grouped in quarters",ylabel="Previous fragments missing")
     a.yaxis.set_major_formatter(PercentFormatter(100,decimals=0))
     a.set_title("After one edit · median loss",loc="left",pad=12,fontsize=13.5)
     points=[r for r in rows if r["later"]=="100"]
@@ -117,7 +117,7 @@ def focus_map(edits):
            xlim=(.1,101),ylim=(4.5,-.5),xlabel="Run number")
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="y",length=0,pad=8)
-    fig.text(.055,.115,"Highlighted: the same oral self-check was applied in four different settings over four successive successful edits.",
+    fig.text(.055,.115,"Four successive edits extended the same oral self-check across four settings.",
              color=RUST,fontsize=10.6,weight="bold")
     save(fig,"focus.png","One retrospective label per edit. Dotted lines mark unsuccessful runs 77 and 95. Multi-setting changes are described in the source log.")
 

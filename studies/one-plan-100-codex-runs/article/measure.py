@@ -1,4 +1,4 @@
-"""Recompute the article's descriptive measures on the original Russian archive.
+"""Recompute the article's descriptive measures on the English edition in data/.
 
 Run with Python, NumPy and SciPy. The separate figures.py script uses Matplotlib.
 """
@@ -12,11 +12,25 @@ import numpy as np
 from scipy.stats import spearmanr
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parent / "data"
 FAILED = {77, 95}
-HEADINGS = ["Назначение", "Маршрут и учебный материал", "Практика, словарь и звук",
-            "Прогресс", "Реализация"]
+HEADINGS = ["Purpose", "Route and learning material", "Practice, Dictionary, and Audio",
+            "Progress", "Implementation"]
 SIZES = (5, 10, 20)
+# Wording that tells an engineer how to treat state saved under an earlier form of
+# the plan. This search can miss plain resume rules and include unrelated uses.
+VERSION_RULE = re.compile(
+    r"previous (?:version|format|rule|route|mode)s?\b"
+    r"|\bold (?:version|format|rule|attempt|save|pair|single|card|lesson|step|round|set)s?\b"
+    r"|\b(?:older|earlier) (?:version|format|save|round)s?\b"
+    r"|before the update|\bon update\b|when updating|updating from"
+    r"|migrat|compatib|without a version|according to its version", re.I)
+# Named mechanics that the plan introduced. A term stays on this list only while it is
+# absent from the baseline, which describes the app that had actually shipped.
+PLAN_ONLY = ["assessment", "mini-dialogue", "final", "finale", "fair", "rehearsal", "two-stage",
+             "three-turn", "short check", "breakdown", "tryout", "scaffold", "Ask and Act",
+             "New Situation", "stall", "paired", "city check", "price turn", "warm-up",
+             "clarification"]
 
 
 def read_focus():
@@ -51,6 +65,42 @@ def fragments(lines, size):
     return counts
 
 
+def sentences(text):
+    """Prose sentences of a plan, without headings and table rows."""
+    found = []
+    for line in text.splitlines():
+        line = re.sub(r"^[-*] +", "", line.strip())
+        if not line or line.startswith(("#", "|")):
+            continue
+        found.extend(s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"(*])", line) if s.strip())
+    return found
+
+
+def version_rules():
+    """Count search matches. The final snapshot has a separate manual review."""
+    baseline = file_text(0)
+    unshipped = [t for t in PLAN_ONLY if not re.search(r"\b" + re.escape(t), baseline, re.I)]
+    assert unshipped == PLAN_ONLY
+    names_unshipped = re.compile(r"\b(?:" + "|".join(map(re.escape, unshipped)) + ")", re.I)
+    counts = {}
+    with (HERE / "version-rules.tsv").open("w") as stream:
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow(["run", "sentences", "version_rules", "version_rules_naming_unshipped"])
+        for run in range(101):
+            all_sentences = sentences(file_text(run))
+            hits = [s for s in all_sentences if VERSION_RULE.search(s)]
+            counts[run] = (len(hits), sum(bool(names_unshipped.search(s)) for s in hits))
+            writer.writerow([run, len(all_sentences), *counts[run]])
+    print("version rules (all, naming a plan-only mechanic)",
+          {run: counts[run] for run in (5, 10, 20, 30, 50, 57, 75, 100)})
+    # One reader labeled every flagged sentence of the final plan by hand.
+    final = [s for s in sentences(file_text(100)) if VERSION_RULE.search(s)]
+    with (HERE / "version-rule-labels.tsv").open() as stream:
+        labeled = list(csv.DictReader(stream, delimiter="\t"))
+    assert [row["sentence"] for row in labeled] == final
+    print("hand labels for the final plan", Counter(row["label"] for row in labeled))
+
+
 def measure_plans(focus):
     rows = []
     previous_blocks = None
@@ -68,7 +118,8 @@ def measure_plans(focus):
                    table_lines=len(re.findall(r"^\|", text, re.M)))
         if run:
             changed = [int(a != b) for a, b in zip(previous_blocks, blocks)]
-            row.update(delta_chars=row["chars"] - rows[-1]["chars"], sections=sum(changed))
+            row.update(delta_chars=row["chars"] - rows[-1]["chars"],
+                       delta_words=row["words"] - rows[-1]["words"], sections=sum(changed))
             row.update({f"section_{i+1}": val for i, val in enumerate(changed)})
             # A count insensitive to punctuation, case and line wrapping.
             distances = []
@@ -99,7 +150,7 @@ def journal_similarity(run_ids):
     freq = Counter()
     for run in run_ids:
         grams = Counter()
-        for word in re.findall(r"[^\W\d_]+", entries[run].lower().replace("ё", "е")):
+        for word in re.findall(r"[^\W\d_]+", entries[run].lower()):
             padded = " " + word + " "
             for k in (3, 4, 5):
                 grams.update(padded[i:i+k] for i in range(len(padded)-k+1))
@@ -151,8 +202,8 @@ def long_horizon():
                 writer.writerow([n, m, old.total(), count, count / old.total()])
                 if m == 100:
                     print("share still in 100", n, count / old.total())
-    sentence = ("Начатый двухэтапный зачёт продолжается с текущего этапа с прежними "
-                "назначениями, отдельными подтверждениями и правилами повтора.")
+    sentence = ("A started two-stage assessment continues from the current stage with the "
+                "original assignments, separate confirmations, and replay rules.")
     present = [n for n in range(101) if sentence in file_text(n)]
     print("unchanged compatibility sentence", min(present), max(present), len(present))
     assert present == list(range(57, 101))
@@ -168,6 +219,11 @@ def main():
         out.writerows(rows)
     edits=[r for r in rows if r["status"]=="edited"]
     assert [r["run"] for r in rows[1:] if r["sections"]==0] == sorted(FAILED)
+    print("words", {r["run"]: r["words"] for r in rows if r["run"] in (0, 5, 10, 15, 20, 25, 30, 50, 75, 100)})
+    print("edits that lengthened / shortened the plan (words)",
+          sum(r["delta_words"] > 0 for r in edits), sum(r["delta_words"] < 0 for r in edits),
+          "shorter:", [(r["run"], r["delta_words"]) for r in edits if r["delta_words"] < 0])
+    version_rules()
     print("Structural breadth",Counter(r["sections"] for r in edits))
     print("Sections changed totals",[sum(r[f"section_{i}"] for r in edits) for i in range(1,6)])
     for lo,hi in [(1,25),(26,50),(51,75),(76,100)]:

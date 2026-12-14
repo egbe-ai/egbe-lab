@@ -1,12 +1,14 @@
 # How iterations changed the quality of the Olá, Portugal! plan
 
-Analysis of snapshots 000–030 of the second series and 000–010 of the first series · 10 December 2026 · Codex
+Analysis of snapshots 000–030 · 10 December 2026 · Codex
+
+> The design review and ordinal ratings are from the experiment. Text counts and figures use the edited English snapshots in this edition.
 
 ## Conclusion
 
-The plan revision deepened the learning mechanics. In the second series, lessons, cards, and dialogues were linked into a route where the learner masters a line, answers with a scaffold, uses it in conversation, and returns to it on schedule. The assessment came to distinguish understanding the question, choosing the relevant condition, and formulating an answer independently. The first series produced more separate ideas, including tasks on the appropriateness of forms of address and reading departure boards. [Final snapshot of series 1](../../experiment-01/planner-history/010.md) · [Snapshot 030 of series 2](planner-history/030.md)
+The plan revision deepened the learning mechanics. Lessons, cards, and dialogues were linked into a route where the learner masters a line, answers with a scaffold, uses it in conversation, and returns to it on schedule. The assessment came to distinguish understanding the question, choosing the relevant condition, and formulating an answer independently. [Snapshot 030](planner-history/030.md)
 
-The new prompt changed the nature of the edits, while growth continued. In the first series, **8 out of 10** edits were pure additions. In the second, **30 out of 30** affected existing text, and each step increased the length. By the tenth run, the second series plan was **28% longer** than the first series plan. By the thirtieth, it had grown from **4,036 to 69,892 characters**, a factor of **17.3**. The agent detailed the exercises, assessment rules, review, and state preservation within the same five sections. [Shared baseline plan](planner-history/000.md) · [First series log](../../experiment-01/RUNS.md) · [Second series log](RUNS.MD)
+**All 30** edits affected existing text, and each one increased the length. By the thirtieth run, the plan had grown from **4,220 to 78,920 characters**, a factor of **18.7**. The agent detailed the exercises, assessment rules, review, and state preservation within the same five sections. [Baseline plan](planner-history/000.md) · [Run log](RUNS.MD)
 
 **Version 030 is suitable as a detailed specification for the learning cycle. A narrower scope of work is needed for the first release.** The plan already includes an end-to-end “At the Café” scenario. Mechanics for all six topics, three additional situations, optional voice recording, and transitions between versions are described alongside it. Some transitions concern intermediate experiment plans. The effect on learners remains a hypothesis, since the experiment measured changes to the document. [Implementation and checks in version 030](planner-history/030.md)
 
@@ -16,7 +18,7 @@ The assessment applies to the plan text. The scale is ordinal, from 0 to 4. **0*
 
 | Criterion | What to look for | Target for 4 points |
 | --- | --- | --- |
-| Learning goal | Who is learning, what actions they are mastering, and whether the situations suit a Russian-speaking beginner in `pt-PT` | Observable everyday actions and modalities suited to A1 are specified for the main topics |
+| Learning goal | Who is learning, what actions they are mastering, and whether the situations suit a beginner in `pt-PT` | Observable everyday actions and modalities suited to A1 are specified for the main topics |
 | Progression and feedback | How the learner moves from an example to independent action and what happens after an error | The lesson, dialogue, hints, and review form a route that can be continued after an error |
 | Transfer and assessment | Whether the learner can complete a task when the voice, wording, or condition changes, and which assisted answers count | The check distinguishes independent performance from assistance and includes a combination not found in the ready-made examples |
 | Coherence and readability | Whether a rule can be found in one place, and whether goals, route, points, cards, and saved state are consistent | The main rules are unambiguous and accessible without cross-referencing repeated passages |
@@ -29,14 +31,13 @@ The CEFR scale was used to calibrate the goals. A1 assumes simple everyday tasks
 
 | Snapshot | Learning goal | Progression | Transfer and assessment | Coherence | First release | Implementation and acceptance | What determines the assessment |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [Shared 000](planner-history/000.md) | 2 | 2 | 1 | 3 | — | — | There are short lessons, cards, and dialogues with choices. This describes an existing application, so assessment of the first release and acceptance of new work do not apply. |
-| [Series 1 · 010](../../experiment-01/planner-history/010.md) | 3 | 2 | 3 | 2 | 1 | 2 | There are independent answers and checks using new wording. The roles of several café modes overlap. Acceptance criteria are specified for individual features, while the overall scope of the release remains open. |
-| [Series 2 · 005](planner-history/005.md) | 3 | 3 | 3 | 3 | 2 | 3 | A “two lessons → dialogue → review mistakes → retry” chain has appeared. Four combinations are already checked, but preparation for them within the lesson is still limited. |
-| [Series 2 · 010](planner-history/010.md) | 3 | 3 | 3 | 3 | 2 | 3 | A mini-dialogue, a new voice, delayed review, and step-by-step review have been added. The first end-to-end topic has been identified, while the scope of the first release remains open. |
-| [Series 2 · 015](planner-history/015.md) | 3 | 4 | 3 | 3 | 2 | 3 | Two wordings, a complete dialogue, oral rehearsal, and asking for a repeat teach the learner to sustain a conversation. The rehearsal can be skipped. |
-| [Series 2 · 020](planner-history/020.md) | 3 | 4 | 4 | 2 | 2 | 3 | The opening turn checks a new combination of familiar words. The lesson, review, and memory use shared mechanics, but the rules are spread across several long paragraphs. |
-| [Series 2 · 025](planner-history/025.md) | 3 | 4 | 4 | 2 | 2 | 3 | The lesson mini-dialogue prepares the learner for the full assessment, and one recording requires different answers in different situations. The check has become stronger and longer. |
-| [Series 2 · 030](planner-history/030.md) | 3 | 4 | 4 | 2 | 2 | 3 | Transfer between topics and a progression from a Russian scaffold to audio have appeared. The document repeats rules and contains requirements for migrating intermediate versions and an assessment dependent on audio. |
+| [000](planner-history/000.md) | 2 | 2 | 1 | 3 | — | — | There are short lessons, cards, and dialogues with choices. This describes an existing application, so assessment of the first release and acceptance of new work do not apply. |
+| [005](planner-history/005.md) | 3 | 3 | 3 | 3 | 2 | 3 | A “two lessons → dialogue → review mistakes → retry” chain has appeared. Four combinations are already checked, but preparation for them within the lesson is still limited. |
+| [010](planner-history/010.md) | 3 | 3 | 3 | 3 | 2 | 3 | A mini-dialogue, a new voice, delayed review, and step-by-step review have been added. The first end-to-end topic has been identified, while the scope of the first release remains open. |
+| [015](planner-history/015.md) | 3 | 4 | 3 | 3 | 2 | 3 | Two wordings, a complete dialogue, oral rehearsal, and asking for a repeat teach the learner to sustain a conversation. The rehearsal can be skipped. |
+| [020](planner-history/020.md) | 3 | 4 | 4 | 2 | 2 | 3 | The opening turn checks a new combination of familiar words. The lesson, review, and memory use shared mechanics, but the rules are spread across several long paragraphs. |
+| [025](planner-history/025.md) | 3 | 4 | 4 | 2 | 2 | 3 | The lesson mini-dialogue prepares the learner for the full assessment, and one recording requires different answers in different situations. The check has become stronger and longer. |
+| [030](planner-history/030.md) | 3 | 4 | 4 | 2 | 2 | 3 | Transfer between topics and a progression from a written prompt to audio have appeared. The document repeats rules and contains requirements for migrating intermediate versions and an assessment dependent on audio. |
 
 By 020, the profile of the final version had already been reached on this scale. Edits 021–030 refine it within the same levels. For example, choosing a stall based on a message heard produces a more practical result, while repeating only the turns that did not pass saves the learner effort. The scale’s plateau keeps these changes visible in the description without artificially raising the assessment. [020](planner-history/020.md) · [021–030 in the log](RUNS.MD) · [030](planner-history/030.md)
 
@@ -49,23 +50,22 @@ By 020, the profile of the final version had already been reached on this scale.
 
 ## Scale and nature of the changes
 
-![Plan length by run. Both series start at 4.0 thousand characters; the first reaches 17.9 thousand in run 10, while the second reaches 22.9 thousand in run 10 and 69.9 thousand in run 30.](plan-growth.png)
+![Length of the English plan in thousands of characters at runs 0, 10, 20 and 30. Values are 4.2, 25.0, 51.6, 78.9.](plan-growth.png)
 
 | Interval | Characters at start → end | Growth | Edits involving line removal or replacement | Steps with reductions |
 | --- | ---: | ---: | ---: | ---: |
-| Series 1 · 000–010 | 4,036 → 17,892 | +13,856 | 2 / 10 | 0 / 10 |
-| Series 2 · 000–010 | 4,036 → 22,945 | +18,909 | 10 / 10 | 0 / 10 |
-| Series 2 · 010–020 | 22,945 → 46,238 | +23,293 | 10 / 10 | 0 / 10 |
-| Series 2 · 020–030 | 46,238 → 69,892 | +23,654 | 10 / 10 | 0 / 10 |
+| 000–010 | 4,220 → 24,984 | +20,764 | 10 / 10 | 0 / 10 |
+| 010–020 | 24,984 → 51,616 | +26,632 | 10 / 10 | 0 / 10 |
+| 020–030 | 51,616 → 78,920 | +27,304 | 10 / 10 | 0 / 10 |
 
-Series 1 added ten second-level headings, one per run. Over 30 runs of series 2, only five such headings remained, as in the zero version. At the same time, the median length of a nonempty line grew from **196** to **695 characters**. The number of headings here hides the increased complexity: for example, the last line of the plan describes new states and several transitions during saved-state recovery at the same time. [First series snapshots](../../experiment-01/planner-history) · [Second series snapshots](planner-history) · [Final implementation](planner-history/030.md)
+Over 30 runs, the plan kept the five second-level headings of the baseline. At the same time, the median length of a nonempty line grew from **214** to **799 characters**. The number of headings here hides the increased complexity: for example, the last line of the plan describes new states and several transitions during saved-state recovery at the same time. [Snapshots](planner-history) · [Final implementation](planner-history/030.md)
 
 ## Where the plan accumulated excess complexity
 
 | Observation | What it changes in implementation |
 | --- | --- |
 | **The rule is written twice.** In 030, the description of scene selection, the second wording, shared components, and final comparison for the short check is repeated almost verbatim in lines 85–86. [030](planner-history/030.md) | One canonical description reduces the risk of inconsistency in the next edit. |
-| **Drafts are treated as product versions.** In 030, the old fair without a stall identifier must be restored as a dialogue in the previous format. This corresponds to intermediate projects 026–027. In the inspected implementation 412d0a1, neither this fair nor its state exists. [026](planner-history/026.md) · [030, line 80](planner-history/030.md) · [Application code](../../ola-portugal-ptlearn/dist/app.js) | Migration should be tied to save schemas that were actually released. Compatibility with an unreleased draft adds a branch and tests without a clear user base. |
+| **Drafts are treated as product versions.** In 030, the old fair without a stall identifier must be restored as a dialogue in the previous format. This corresponds to intermediate projects 026–027. In the inspected implementation 412d0a1, neither this fair nor its state exists. [026](planner-history/026.md) · [030, line 80](planner-history/030.md) | Migration should be tied to save schemas that were actually released. Compatibility with an unreleased draft adds a branch and tests without a clear user base. |
 | **The first release boundary is open.** “At the Café” is named as the first end-to-end scenario, while three stops with final scenes and state recovery are also defined. The final scenes alone call for 12 recordings, 4 per stop. [030, lines 79 and 93](planner-history/030.md) | Reusing screens reduces code, but audio creation and checking, answers for different combinations, context preservation, and transition tests remain. |
 | **The skill is measured narrowly.** The assessment checks typed text against predefined normalized variants. Voice recording is optional and intended for personal comparison. The main assessment depends on working audio, and checking the difficulty of natural pacing and two voices requires beginners. [030, lines 48–51 and 82–84](planner-history/030.md) · [CEFR, A1 descriptors](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search) | The assessment indicator should be interpreted as audio comprehension and a written response in a prepared scenario. The set of acceptable variants should be checked with a native speaker `pt-PT`, and the audio playback and recovery after a failure should be tested on the target devices. |
 
@@ -77,67 +77,65 @@ To check the **effect of planning mode**, compare several independent chains sta
 
 To check the **benefit to the learner**, compare the existing “At the Café” lesson with the new cycle in the pilot, using comparable lesson time. The primary outcome is completing a new everyday task from an unfamiliar recording, without a text hint, after a pause. The appropriateness of acceptable answers is evaluated against rules checked in advance. Record separately the completion rate, time, requests for help, and oral performance if it is part of the goal. These indicators will make it possible to distinguish gains from the course structure from a more demanding assessment within the app.
 
-## Appendix · Effect of each run in the second series
+## Appendix · Effect of each run
 
-The short descriptions are based on a comparison of adjacent snapshots and the log. Changes in length are measured in characters of the original Markdown.
+The short descriptions are based on a comparison of adjacent snapshots and the log. Changes in length are measured in characters of the Markdown snapshots.
 
 | Run | Δ characters | Main effect on the plan |
 | ---: | ---: | --- |
-| 001 | +2,392 | A dialogue with independent input becomes part of completing the topic. |
-| 002 | +1,636 | Error review returns the learner to difficult phrases before a new dialogue attempt. |
-| 003 | +1,812 | A required key question is added; before the answer, it is available only through listening. |
-| 004 | +1,240 | The same key question is checked under different conditions. |
-| 005 | +1,869 | The assessment covers all four combinations; unchecked ones are moved to a short round. |
-| 006 | +2,175 | A mini-dialogue replaces the written exercise at the end of the second lesson. |
-| 007 | +2,419 | After assessment, key phrases move into spaced repetition. |
-| 008 | +1,464 | Cross conditions check mastered phrases with a new combination of scene conditions. |
-| 009 | +1,433 | A second speaker appears in the short round, and their recording is saved for review. |
-| 010 | +2,469 | Review is divided into understanding the question, choosing the condition, and giving an independent answer. |
-| 011 | +1,455 | Two natural phrasings of the question are learned and checked as one intention. |
-| 012 | +2,246 | Cards cyclically change the phrasing or a secondary condition. |
-| 013 | +2,248 | The full conversation moves from the main task to two follow-up questions. |
-| 014 | +3,323 | The options are revealed after independent oral rehearsal. |
-| 015 | +2,628 | The learner practices asking for a line to be repeated across different topics. |
-| 016 | +3,586 | The opening line is transferred to a new conversational goal. |
-| 017 | +2,024 | Spaced repetition of key answers begins after the lesson. |
-| 018 | +1,380 | A step-by-step review replaces showing options in the mini-dialogue. |
-| 019 | +3,002 | Formulating an answer independently replaces choosing a translation. |
-| 020 | +1,401 | The first assessment turn requires a new combination of familiar elements. |
-| 021 | +3,958 | The opening line enters review before the assessment. |
-| 022 | +3,096 | A meaningful segment of the MP3 is reviewed before listening to the whole line again. |
-| 023 | +2,112 | Checking the meaning of what was heard is separated from formulating the answer. |
-| 024 | +1,611 | One recording under two conditions requires different answers, and the short check is expanded. |
-| 025 | +2,869 | The mini-dialogue prepares the learner for the full conversation, including the first turn. |
-| 026 | +3,168 | An optional market connects material from two topics. |
-| 027 | +853 | When retaking the full conversation, only turns that did not pass are repeated. |
-| 028 | +2,161 | At the market, the learner understands a new instruction by listening and chooses a stall. |
-| 029 | +1,337 | The cross-topic dialogue format is extended to all three stops. |
-| 030 | +2,489 | The lesson adds a transition from answering with Russian support to answering based on a question heard. |
+| 001 | +2,494 | A dialogue with independent input becomes part of completing the topic. |
+| 002 | +1,838 | Error review returns the learner to difficult phrases before a new dialogue attempt. |
+| 003 | +2,031 | A required key question is added; before the answer, it is available only through listening. |
+| 004 | +1,377 | The same key question is checked under different conditions. |
+| 005 | +1,988 | The assessment covers all four combinations; unchecked ones are moved to a short round. |
+| 006 | +2,514 | A mini-dialogue replaces the written exercise at the end of the second lesson. |
+| 007 | +2,678 | After assessment, key phrases move into spaced repetition. |
+| 008 | +1,552 | Cross conditions check mastered phrases with a new combination of scene conditions. |
+| 009 | +1,616 | A second speaker appears in the short round, and their recording is saved for review. |
+| 010 | +2,676 | Review is divided into understanding the question, choosing the condition, and giving an independent answer. |
+| 011 | +1,519 | Two natural phrasings of the question are learned and checked as one intention. |
+| 012 | +2,593 | Cards cyclically change the phrasing or a secondary condition. |
+| 013 | +2,486 | The full conversation moves from the main task to two follow-up questions. |
+| 014 | +3,832 | The options are revealed after independent oral rehearsal. |
+| 015 | +2,967 | The learner practices asking for a line to be repeated across different topics. |
+| 016 | +4,022 | The opening line is transferred to a new conversational goal. |
+| 017 | +2,305 | Spaced repetition of key answers begins after the lesson. |
+| 018 | +1,543 | A step-by-step review replaces showing options in the mini-dialogue. |
+| 019 | +3,566 | Formulating an answer independently replaces choosing a translation. |
+| 020 | +1,799 | The first assessment turn requires a new combination of familiar elements. |
+| 021 | +4,449 | The opening line enters review before the assessment. |
+| 022 | +3,613 | A meaningful segment of the MP3 is reviewed before listening to the whole line again. |
+| 023 | +2,583 | Checking the meaning of what was heard is separated from formulating the answer. |
+| 024 | +1,854 | One recording under two conditions requires different answers, and the short check is expanded. |
+| 025 | +3,429 | The mini-dialogue prepares the learner for the full conversation, including the first turn. |
+| 026 | +3,587 | An optional market connects material from two topics. |
+| 027 | +910 | When retaking the full conversation, only turns that did not pass are repeated. |
+| 028 | +2,609 | At the market, the learner understands a new instruction by listening and chooses a stall. |
+| 029 | +1,300 | The cross-topic dialogue format is extended to all three stops. |
+| 030 | +2,970 | The lesson adds a transition from answering with written guidance to answering based on a question heard. |
 
 ## Sources and verification
 
-- The unit of observation is an adjacent pair of snapshots from one series. The first series has 10 transitions; the second has 30. Both versions 000 are byte-for-byte identical. The first 10 transitions of each series were used for a direct comparison. The prompt wording was taken from the logs and corresponds to the respective series. In the first series’ log, the prompt for a future stage is recorded separately from the one actually used in runs 1–10. [First series](../../experiment-01/RUNS.md) · [Second series](RUNS.MD)
-- Volume is the number of Unicode characters after decoding UTF-8, including formatting and line breaks. A pure insertion neither changes nor removes any existing line in a sequential line-by-line diff. Replacing a line counts as removing the old line and adding a new one. This indicator does not determine whether a feature was removed. The original implementation 412d0a1 was used to check the release boundaries. [Original snapshot](planner-history/000.md) · [Audio, exercises, and saving](../../ola-portugal-ptlearn/dist/app.js)
-- The same starting point and model help compare these two cases. Each instruction has one trajectory, and edits within a chain depend on one another. The effect of the instruction cannot be separated from generation randomness, the influence of earlier edits, or differences in actual token costs. The snapshots show planning quality against expert criteria, volume, and the nature of the edits. There is no implementation of the new features or data on learner outcomes.
+- The unit of observation is an adjacent pair of snapshots. There are 30 transitions. The log includes the prompt in English. [Run log](RUNS.MD)
+- Volume is the number of Unicode characters after decoding UTF-8, including formatting and line breaks. A pure insertion neither changes nor removes any existing line in a sequential line-by-line diff. Replacing a line counts as removing the old line and adding a new one. This indicator does not determine whether a feature was removed. The original implementation 412d0a1 was used to check the release boundaries. [Original snapshot](planner-history/000.md)
+- This is one trajectory, and edits within a chain depend on one another. The effect of the instruction cannot be separated from generation randomness or the influence of earlier edits. The snapshots show planning quality against expert criteria, volume, and the nature of the edits. There is no implementation of the new features or data on learner outcomes.
 
-The numerical comparison can be reproduced from the project root using standard Python.
+The numbers can be reproduced from this directory using standard Python. Running `python figures.py` redraws the chart and needs Matplotlib.
 
 ```python
 from difflib import SequenceMatcher
 from pathlib import Path
 
-for folder in ("experiment-01", "experiment-02"):
-    snapshots = sorted((Path(folder) / "planner-history").glob("*.md"))
-    plans = [p.read_bytes().decode("utf-8") for p in snapshots]
-    sizes = [len(text) for text in plans]
-    inserts = []
-    for before, after in zip(plans, plans[1:]):
-        opcodes = SequenceMatcher(
-            None, before.splitlines(), after.splitlines(), autojunk=False
-        ).get_opcodes()
-        inserts.append(all(tag in {"insert", "equal"} for tag, *_ in opcodes))
-    print(folder, "sizes", sizes)
-    print("first 10 pure inserts", sum(inserts[:10]))
-    print("all pure inserts", sum(inserts))
-    print("shrinking steps", sum(a > b for a, b in zip(sizes, sizes[1:])))
+history = Path("planner-history")
+plans = [(history / f"{n:03}.md").read_bytes().decode("utf-8") for n in range(31)]
+sizes = [len(text) for text in plans]
+inserts = []
+for before, after in zip(plans, plans[1:]):
+    opcodes = SequenceMatcher(
+        None, before.splitlines(), after.splitlines(), autojunk=False
+    ).get_opcodes()
+    inserts.append(all(tag in {"insert", "equal"} for tag, *_ in opcodes))
+print("sizes", sizes)
+print("pure inserts", sum(inserts))
+print("shrinking steps", sum(a > b for a, b in zip(sizes, sizes[1:])))
 ```

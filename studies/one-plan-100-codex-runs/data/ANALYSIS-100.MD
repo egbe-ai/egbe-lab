@@ -1,12 +1,14 @@
 # Olá, Portugal! · Iteration results 031–100
 
-Second series, comparison with snapshot 030 · 11 December 2026 · Codex
+Comparison with snapshot 030 · 11 December 2026 · Codex
+
+> The design review and ordinal ratings are from the experiment. Text counts and figures use the edited English snapshots in this edition.
 
 ## Conclusion
 
 **The continuation deepened the learning tasks and simplified the learner’s path in some places.** In version 030, assessment required seven mandatory turns; in version 100, a new conversation with an unfamiliar speaker consists of three. The course added separate oral self-check and automatic checking of written answers, a return to the conversation after a week, and a transfer of a phrase from a lesson to another everyday context. The set of rules, schedules, and save options grew. The effect of the edits on learner outcomes was not measured in this series. [Version 030](planner-history/030.md) · [Version 100](planner-history/100.md)
 
-**Local reductions appeared, while overall growth continued.** Of 70 runs, 64 lengthened the plan, 4 reduced it, and 2 left it unchanged. The plan grew from **69,892 to 268,472 characters** — **3.84 times** the size at snapshot 030. Sessions [077](planner-history/077.md) and [095](planner-history/095.md) ended without an accepted edit, and the following runs continued from the last saved plan. [Log 031–100](RUNS.MD)
+**Local reductions appeared, while overall growth continued.** Of 70 runs, 65 lengthened the plan, 3 reduced it, and 2 left it unchanged. The plan grew from **78,920 to 303,483 characters** — **3.85 times** the size at snapshot 030. Sessions [077](planner-history/077.md) and [095](planner-history/095.md) ended without an accepted edit, and the following runs continued from the last saved plan. [Log 031–100](RUNS.MD)
 
 ## Plan length and frequency of reductions
 
@@ -14,19 +16,21 @@ Second series, comparison with snapshot 030 · 11 December 2026 · Codex
 
 | Runs | Characters at start → end | Net increase | Increased | Decreased | Unchanged |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 031–050 | 69,892 → 128,491 | +58,599 | 20 | 0 | 0 |
-| 051–075 | 128,491 → 184,791 | +56,300 | 22 | 3 | 0 |
-| 076–100 | 184,791 → 268,472 | +83,681 | 22 | 1 | 2 |
-| 031–100 | 69,892 → 268,472 | +198,580 | 64 | 4 | 2 |
+| 031–050 | 78,920 → 144,880 | +65,960 | 20 | 0 | 0 |
+| 051–075 | 144,880 → 208,267 | +63,387 | 22 | 3 | 0 |
+| 076–100 | 208,267 → 303,483 | +95,216 | 23 | 0 | 2 |
+| 031–100 | 78,920 → 303,483 | +224,563 | 65 | 3 | 2 |
 
-The text was shortened in four runs — [055](planner-history/055.md) (−3,755), [057](planner-history/057.md) (−8,615), [070](planner-history/070.md) (−598), [090](planner-history/090.md) (−13). The median length of a non-empty line increased from 695 to 861 characters, while the number of second-level sections remained 5. The number of lines increased from 108 to 325. The plan became harder to scan with the same number of main sections.
+The text was shortened in three runs — [055](planner-history/055.md) (−4,401), [057](planner-history/057.md) (−9,310) and [070](planner-history/070.md) (−690). Run [090](planner-history/090.md) added 5 characters while removing 5 words, so a count in words shows four reductions. [Word counts by run](../article/runs.tsv)
+
+The median length of a non-empty line increased from 799 to 984 characters, while the number of second-level sections remained 5. The number of lines increased from 108 to 325. The time readers needed to find a rule was not measured.
 
 ## Assessment against the previous criteria
 
 The same ordinal scale 0–4 as in the report on version 030 was used. This is one reader’s assessment of the plan, with the version order known. Scores are shown separately by criterion. [Rubric and original assessment](ANALYSIS.MD)
 
 | Snapshot | Learning goal | Progression | Transfer and assessment | Coherence | First release | Implementation and acceptance | What changed within the level |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [030](planner-history/030.md) | 3 | 4 | 4 | 2 | 2 | 3 | A strong learning cycle and transfer check. Seven turns, mostly written assessment, and a lot of interdependent state. |
 | [050](planner-history/050.md) | 3 | 4 | 4 | 2 | 2 | 3 | The map clarifies the goals of 12 lessons. Five assessment turns and new “Ask and Act” tasks add parameters that are absent from the source data. |
 | [075](planner-history/075.md) | 3 | 4 | 4 | 2 | 2 | 3 | Assessment is combined into one conversation; the final and lessons can be completed aloud. Some reductions to the learner’s path come with added modes and migrations. |
@@ -57,7 +61,7 @@ The observable actions of the learner in specific scenarios changed the most. Th
 
 ## What makes the plan difficult to hand off for development
 
-1. **Compatibility describes the history of drafts.** The fair final and the assessment were rewritten several times. The text preserves separate rules for an already started fair, a two-stage assessment, an early three-turn assessment, and later modes. In the original app at revision 412d0a1, there were ordinary lessons and dialogues with choices, but no storage for already started versions of the new mechanics from the experiment. Before the first release, migrations should be checked against the schemas that actually occur for users. Branches for drafts can be treated as specification debt until their necessity is confirmed by a release. [100, lines 323–325](planner-history/100.md) · [Original app](../../ola-portugal-ptlearn/dist/app.js)
+1. **Compatibility describes the history of drafts.** The fair final and the assessment were rewritten several times. The text preserves separate rules for an already started fair, a two-stage assessment, an early three-turn assessment, and later modes. In the original app at revision 412d0a1, there were ordinary lessons and dialogues with choices, but no storage for already started versions of the new mechanics from the experiment. Before the first release, migrations should be checked against the schemas that actually occur for users. Branches for drafts can be treated as specification debt until their necessity is confirmed by a release. [100, lines 323–325](planner-history/100.md)
 2. **The shared queue became a set of interrelated states.** Opening cards, follow-up cards, the final, separate question discrimination, the weekly conversation, and preparation before assessment reuse screens. However, they have different reasons for appearing, sources of context, due dates, priorities, success conditions, and state transfer rules. The number of screens poorly reflects the amount of implementation work. For the pilot, a single table is more useful: “event → queue and priority → transition after an error or skip.” [080](planner-history/080.md) · [081](planner-history/081.md) · [083](planner-history/083.md) · [084](planner-history/084.md) · [100](planner-history/100.md)
 3. **Oral availability and comparability are different properties.** Without a microphone, the learner can complete an oral self-check of meaning. This mode expands practice, but its result must be distinguished from checking typed text and from an oral assessment by an independent evaluator. Even the written check recognizes only variants described in advance, and acceptable phrasings and speaking difficulty need to be checked with the target audience. [078](planner-history/078.md) · [087](planner-history/087.md) · [090](planner-history/090.md) · [Snapshot criteria 030](ANALYSIS.MD)
 
@@ -69,17 +73,17 @@ The observable actions of the learner in specific scenarios changed the most. Th
 
 ## Sources and verification
 
-- 70 consecutive transitions in the second series were compared. Each has a log entry, adjacent snapshots, and a session outcome. Two unsuccessful runs were saved as unchanged snapshots: 077 matches 076, and 095 matches 094. Their outcome is included in the denominator 70. [Second series log](RUNS.MD) · [Original methodology](ANALYSIS.MD)
+- 70 consecutive transitions were compared. Each has a log entry, adjacent snapshots, and a session outcome. Two unsuccessful runs were saved as unchanged snapshots: 077 matches 076, and 095 matches 094. Their outcome is included in the denominator 70. [Run log](RUNS.MD) · [Original methodology](ANALYSIS.MD)
 - Volume is the number of Unicode UTF-8 characters after decoding, including markup and line breaks. Net change is the length of the new snapshot minus the length of the previous one. The line-by-line comparison separately checks whether old lines were removed or replaced. All 68 accepted edits affected existing text. This indicator alone does not mean that a mechanic was removed or made simpler.
 - Snapshots 031–050, 051–075, and 076–100 describe one sequential path. Each subsequent run received the previous version. These intervals do not represent independent samples, and the qualitative assessment was conducted retrospectively. The experiment supports conclusions about these snapshots and specific decisions; the effect of the prompt and the impact on learner outcomes require separate comparisons.
-- Completeness was checked against the continuous numbering of snapshots and log entries 000–100. The current `PLAN.MD` is byte-for-byte identical to snapshot 100. The local project revision 412d0a1 was checked. The previous report on version 030 was saved separately. [Current plan](planner/PLAN.MD) · [Snapshot 100](planner-history/100.md) · [Report on 030](ANALYSIS.MD)
+- Completeness was checked against the continuous numbering of snapshots and log entries 000–100. The English edition of `PLAN.MD` is byte-for-byte identical to snapshot 100. The local project revision 412d0a1 was checked. The previous report on version 030 was saved separately. [Current plan](planner/PLAN.MD) · [Snapshot 100](planner-history/100.md) · [Report on 030](ANALYSIS.MD)
 
-The numerical summary can be reproduced from the project root.
+The numerical summary can be reproduced from this directory. Running `python figures.py` redraws the chart and needs Matplotlib.
 
 ```python
 from pathlib import Path
 
-history = Path("experiment-02/planner-history")
+history = Path("planner-history")
 sizes = [len((history / f"{n:03}.md").read_bytes().decode("utf-8"))
          for n in range(30, 101)]
 for a, b in [(31, 50), (51, 75), (76, 100), (31, 100)]:

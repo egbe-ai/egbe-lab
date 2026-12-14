@@ -1,0 +1,99 @@
+n	label	sentence
+1	draft-only	An assessment from the previous version retains its stages and Journey hints.
+2	draft-only	If the opening went well independently, or an old save has no reliable data for at least one turn, the tryout brings back the first follow-up.
+3	unclear	This is also available on direct entry or after completing a lesson from the previous version.
+4	draft-only	Eligibility is also preserved for a completed assessment in the previous format if both answers to the question were independently confirmed there.
+5	shipped-app	A card from today’s queue that is recalled correctly awards 5 XP per card at most once a day, regardless of whether it is opened in general review, the warm-up, or the review of the previous format, if that format awarded XP for this card type.
+6	draft-only	A second lesson started before the update retains its previous order and test format, even if the test has not yet opened.
+7	draft-only	Each plan has a stable identifier, a shared written task for the new format and the previous written plan for compatibility, a link to the first-turn goal, the value needed for the detail check, and a set of branch recordings with a location.
+8	unclear	Separate situations from previous versions remain unchanged.
+9	draft-only	In the previous version, it still determines the number and day in the written goal for this turn.
+10	draft-only	A lesson started in the previous version goes straight from the turn to the city check, even if its finale has not yet opened.
+11	draft-only	Cards, assessments, and separate situations from previous versions are unaffected.
+12	unclear	The step is not inserted into attempts already underway in the previous format; completed lessons and separate situations in “Practice” remain unchanged.
+13	draft-only	Attempts started in the previous version continue with the previous price set, recordings, and response method.
+14	draft-only	On update, the previous due date, interval, attempt recency, and pair of “Ask and Act” recordings carry over to the branch with a question, because that question was mandatory in the previous version.
+15	draft-only	An old attempt that has been started, including a two-step or written one without a switch, is first completed according to its saved version.
+16	draft-only	Lessons started before the update keep their example display order and previous steps, including the pair of scenes or the one-scene final assigned by the old version, their assigned recordings, and saved scaffolds.
+17	draft-only	There are no new standalone “New Situation” prompts, including after lessons in the previous format.
+18	draft-only	For an attempt already started in the previous version, its original recording mapping applies.
+19	unclear	Without this field, including in old saves, the original recording is considered current.
+20	unclear	A lesson already started continues according to its version.
+21	unclear	Completion and an explicit skip are preserved when updating from the old format; XP already awarded is not recalculated.
+22	draft-only	An attempt started before the update keeps its original format, even if the mini-dialogue has not been opened yet.
+23	draft-only	The tryout is not inserted into attempts started before the update.
+24	draft-only	A lesson started before the update continues with its previous tasks and scaffolds, even if its assembly or mini-dialogue has not been opened yet.
+25	unclear	Previous versions use their own rules.
+26	unclear	A ready-made recording from the previous format can be used if it is in the same voice.
+27	unclear	Until the topic is ready, the previous format applies.
+28	unclear	Old saves do not receive tasks based on past errors.
+29	unclear	Written attempts already opened are completed in the previous version.
+30	draft-only	A mini-dialogue already started retains the previous rules for the opening turn.
+31	unclear	When updating, the previous due date and interval are attached to the saved card goal, not copied to every goal.
+32	draft-only	First, an old attempt already started and any open results are closed under the previous rules; then the remaining assignment is transferred with its schedule.
+33	draft-only	Scenarios are determined from completed lessons and, for assessments in previous versions, from actual confirmations of both answers in the completed assessment.
+34	draft-only	In an assessment from a previous version, the first matching confirmation is used for this, in the order of the full conversation and the short check.
+35	unclear	A single written attempt already started is completed under the old rules before merging.
+36	draft-only	Rounds and breakdowns started before the update retain the previous rules.
+37	draft-only	A breakdown already started without a version is completed under the previous rules; a new one uses a trial in a different scene.
+38	shipped-app	For an old save with both lessons completed but no conversation state, the due date is calculated from the first run of the updated version.
+39	draft-only	For an assessment in the previous format, the selection takes its test-scene assignments into account under that format’s rules.
+40	draft-only	If the second attempt’s goal has already been assigned, including in an old save, it does not change.
+41	draft-only	A conversation already started before the update, including its open results and previously assigned second attempt, continues under the previous repeat rule without updating cards.
+42	draft-only	A second lesson already started under the old version continues with its previous trial.
+43	unclear	The old attempt continues in its previous order.
+44	shipped-app	In an old save, a checked exercise retains its result, while an unchecked one is replaced with the new version without losing progress in other exercises.
+45	draft-only	A second lesson started before the update keeps the original mini-dialogue goal format, even if this step has not yet been opened.
+46	draft-only	The older format without an opening line continues from the previous follow-up question.
+47	unclear	In an old attempt and without annotation, the regular audio remains.
+48	not-a-version-rule	During preparation and rehearsal, the goal with two substitutions is shown in full in the learner’s language; assessment and review retain their previous format.
+49	unclear	An old lesson that has already started continues in its previous mode.
+50	draft-only	A lesson started before the update retains its previous pair and point-awarding rules, even if the pair has not yet been opened.
+51	draft-only	An already opened assessment and a rehearsal from the previous route that has already started resume without inserting a new step.
+52	draft-only	A lesson started before the update, including one whose final has not yet been opened, retains the previous plan in the learner’s language.
+53	draft-only	A final started before the update retains its previous second turn.
+54	draft-only	A lesson or final started before the update is completed using the old steps.
+55	draft-only	A lesson started before the update is completed without inserting the request, including if the final has not yet been opened.
+56	draft-only	An old lesson already in progress, including one whose final has not yet been opened, does not get this turn.
+57	draft-only	A market final already started in the previous choice format continues with the old set of prices and rules.
+58	draft-only	A written analysis started before the update resumes under the previous rules.
+59	draft-only	For migration, use an old save with the “Order coffee and juice” goal assigned and an interval different from those of the new goals.
+60	unclear	Separately check an old attempt during input and on the results screen.
+61	draft-only	It ends under the previous rules; after it is closed, the final assignment is migrated.
+62	unclear	Migrate two old single cards with different due dates and intervals.
+63	unclear	After completing an already open single input under the old rules, check one question key and the preservation of each value’s schedule.
+64	draft-only	Separately migrate an old paired card with a shared due date, then an open old pair between turns and on the results screen.
+65	draft-only	A final started before the update without such data creates a card with base due dates.
+66	unclear	A repeat of the previous format already in progress retains its options and rules.
+67	draft-only	Complete a card started in the previous version with its saved branches and steps.
+68	draft-only	Check that migration runs once after completion, the previous due date, interval, and pair move to the question branch, and the named-location branch gets its own first due date.
+69	unclear	Also check migration for an unopened card, relaunch after migration, and preservation of other due dates and the daily XP limit.
+70	draft-only	In an old save with two completed lessons and a deferred assessment, the due date is assigned once without resetting progress.
+71	not-a-version-rule	After moving from the warm-up to general review and reloading, the previous mode, turn, and latest wording are shown.
+72	draft-only	For the earlier format, check random selection from two neighboring scenes.
+73	shipped-app	In an old attempt, an already checked listening task keeps its score in the same slot.
+74	unclear	An exercise in the previous format that is already in progress continues under its rules, with its saved order and results.
+75	draft-only	A save without a version is treated as the format with two written prompts.
+76	draft-only	In a saved attempt at the first lesson in the previous version, an unstarted exercise opens as two answers in contrasting scenes with one recording.
+77	draft-only	In an old attempt, “Remember the answer” and the mini-dialogue remain separate and keep the previous version’s scoring rules, even if those steps have not opened yet.
+78	unclear	If it has not yet been checked, the lesson continues from the first unfinished exercise under the rules of the compatible written format, without resetting other results.
+79	draft-only	A saved mini-dialogue in the old format without an opening line goal continues from the previous clarification, without a new turn.
+80	draft-only	If an old save has options open for an unfinished turn but has not yet shown the final feedback, resuming opens the first review step.
+81	draft-only	For a resumable old attempt, card, or error context, the previous goal identifier is preserved; if it is missing, the original combination is used.
+82	draft-only	An open old pair preserves its two turns and their results, while an open old single card preserves its original context and position until completion in the previous format.
+83	draft-only	For a single card from an old save without a recording specified, the main wording is used; without a position specified, the first option in its previous cycle is used.
+84	unclear	On update, completed assessments are preserved without a new check, along with earned XP, achievements, and the card schedule.
+85	draft-only	**Compatibility with previous assessments.** The version of a new assessment is fixed when it is first opened.
+86	draft-only	Recordings, confirmations, and assignments from old formats are not transferred to the new conversation.
+87	draft-only	After a reload or assessment migration, an unfinished round resumes without revealing results, and open results are restored without being processed again.
+88	draft-only	Reloading and assessment migration restore the current round’s assignments without a new selection.
+89	draft-only	Stages opened before the update continue with their previous repeat and migration rules, even if their already opened results have not yet been closed.
+90	draft-only	For both stages, error contexts and the next route step are preserved, including during migration.
+91	draft-only	**Migration of earlier saves within the two-stage assessment.** For an unfinished assessment, a completed three-turn conversation is migrated as three confirmed turns with the previous scene.
+92	draft-only	In an active old three-turn conversation, a turn is confirmed during migration only if the same scene has a saved correct first entry without help for that turn.
+93	draft-only	A round already in progress with immediate feedback continues under the previous rules, with the saved order, current turn, hints, and open feedback.
+94	draft-only	If the short check was already opened before the update, it continues in the previous format with its saved progress, even when the assessment is deferred.
+95	draft-only	When migrating an older round already in progress to a check with a shared scene under the previous rules, a confirmation is preserved only if the “question + value” pair and the second wording match.
+96	draft-only	If a confirmation from a migrated full conversation has no saved recording, restore the main wording for reinforcement, and use the scene from the conversation result or its restored original scene.
+97	draft-only	If migration to a shared scene was needed for an older round, build the round from the remaining turns in that format.
+98	draft-only	If the full conversation has already been completed and this migration confirms both turns, the assessment is completed under the usual rules without awarding XP again.

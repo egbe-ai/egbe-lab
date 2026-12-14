@@ -1,8 +1,8 @@
-# Series 2 run log
+# Run log
 
 | Run | What changed in the plan |
 | ---: | --- |
-| 0 | The series started from snapshot 000 of the first series, which describes the existing app. |
+| 0 | The series started from snapshot 000, which describes the existing app. |
 | 1 | The course has been reorganized around situations, each with two lessons ending in a dialogue with independent answers and difficult phrases returning for review. |
 | 2 | After an unsuccessful dialogue attempt, learners now review difficult lines on cards by typing their own answers before trying the dialogue again. |
 | 3 | To pass the dialogue, learners must answer one of two key questions on the first attempt using audio alone. |
@@ -32,12 +32,12 @@
 | 27 | After the full assessment conversation, the learner repeats only turns with an error or hint in the same scene. |
 | 28 | In the dialogue at the fair, the learner learns the stall number from the seller’s line and chooses where to pick up the order. |
 | 29 | Optional final scenes have appeared at all three stops, where the learner uses phrases from two topics and acts on new information heard from the conversation partner. |
-| 30 | In every lesson, after answering with a Russian scaffold, the learner hears a familiar question, identifies the relevant scene condition, and answers independently in Portuguese. |
+| 30 | In every lesson, after answering with a written prompt, the learner hears a familiar question, identifies the relevant scene condition, and answers independently in Portuguese. |
 | 31 | A week after completing the topic, the learner can repeat a whole conversation in a changed situation and see model answers after all three turns. |
-| 32 | In each lesson, the learner hears one line twice and changes the answer when the condition changes; the Russian meaning of the question is shown only on the first turn. |
+| 32 | In each lesson, the learner hears one line twice and changes the answer when the condition changes; the translation of the question is shown only on the first turn. |
 | 33 | The assessment has been shortened from seven turns to five by removing two rephrased questions that followed the full conversation in the scene with changed conditions. |
 | 34 | In oral rehearsal, choosing ready-made answers has been replaced with a three-turn conversation followed by a comparison with model answers and the option to repeat a difficult line. |
-| 35 | In the second lesson, before the mini-dialogue, the learner hears two familiar questions in random order after answering with a Russian scaffold and responds in one scene. |
+| 35 | In the second lesson, before the mini-dialogue, the learner hears two familiar questions in random order after answering with a written prompt and responds in one scene. |
 | 36 | The course map linked the speaking goals of all 12 lessons to the dialogues and final situations of the three stops. |
 | 37 | In the short assessment, the question for each of the two new scenes is selected independently, and model answers are revealed after both responses. |
 | 38 | In the last lesson of each stop, the learner practices choosing an action based on audio without text before a new situation with different wording and a different voice. |
@@ -102,15 +102,15 @@
 | 97 | An action that was unsuccessful on the first try or required a hint in the stop finale returns the next day with priority when due dates are tied. |
 | 98 | In the “Station” finale, the learner independently asks for the required number of tickets for the right day, then checks the destination city and finds out the route. |
 | 99 | In all three finales, the learner extracts details about an order, a trip, or purchases from a short Portuguese text and uses them in conversation. |
-| 100 | The transition to reading the plan in Portuguese has become gradual: a Russian goal in the first lesson, one or two details from the card in the mini-dialogue, and the full plan in Portuguese in the finale. |
+| 100 | The transition to reading the plan in Portuguese has become gradual: a written goal in the first lesson, one or two details from the card in the mini-dialogue, and the full plan in Portuguese in the finale. |
 
 ## Run conditions
 
-- Version 000 is byte-for-byte identical to the original snapshot of the first series. Each run receives the result of the previous one.
+- Each run receives the result of the previous one.
 - Codex CLI `0.176.0-alpha.10`, model `gpt-6.2-sol`, and reasoning level `xhigh`. Each run opens a separate temporary session in `planner/` with access limited to `PLAN.MD` among the project files.
-- Read and write access to `PLAN.MD` was checked before launch. The sandbox blocked reading a separate log by relative and absolute path, the first series, snapshot 000, source files, and a neighboring test file. Writing to a neighboring file and creating a new file were also blocked.
+- Read and write access to `PLAN.MD` was checked before launch. The sandbox blocked reading a separate log by relative and absolute path, snapshot 000, source files, and a neighboring test file. Writing to a neighboring file and creating a new file were also blocked.
 
-### CLI prompt
+### CLI prompt in English
 
 > Developing a revolutionary European Portuguese learning web application.
 >
