@@ -1,4 +1,4 @@
-# ![Egbe Lab — Studies and experiments](assets/readme/egbe-lab-banner.svg)
+# ![Egbe Labs — Studies and experiments](assets/readme/egbe-lab-banner.svg)
 
 [![Egbe.ai](assets/readme/company.svg)](https://egbe.ai/)
 [![Egbe on LinkedIn](assets/readme/linkedin.svg)](https://www.linkedin.com/company/egbe-ai/)
@@ -7,7 +7,7 @@
 
 [![Browse all 101 plan snapshots](assets/readme/snapshots.svg)](studies/one-plan-100-codex-runs/data/planner-history/)
 
-At Egbe, we build tools for people who run businesses with AI agents. Here we share studies from that work, with the prompts, revision histories, and measurements behind our findings.
+At Egbe, we build tools for people who run businesses with AI agents. Egbe Labs shares studies from that work, with the prompts, revision histories, and measurements behind our findings.
 
 ## Studies
 
@@ -23,3 +23,7 @@ The plan grew by 42,315 words after draft 20. The Implementation section account
 - [Follow the café example through the study](studies/one-plan-100-codex-runs/README.md)
 - [Check the prompt and all 100 attempts](studies/one-plan-100-codex-runs/data/RUNS.MD)
 - [Download the measurements by draft](studies/one-plan-100-codex-runs/article/by-draft.tsv)
+
+## More from Egbe
+
+**[Egbe Marketing Skills](https://github.com/egbe-ai/marketing-skills)** — Open-source skills that help founders use AI agents to research markets, plan acquisition tests, check landing pages before sending traffic, and calculate unit economics. They work with Claude Code, Codex, and Cursor without an Egbe account.
