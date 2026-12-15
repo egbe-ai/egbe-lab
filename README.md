@@ -23,3 +23,7 @@ The plan grew by 42,315 words after draft 20. The Implementation section account
 - [Follow the café example through the study](studies/one-plan-100-codex-runs/README.md)
 - [Check the prompt and all 100 attempts](studies/one-plan-100-codex-runs/data/RUNS.MD)
 - [Download the measurements by draft](studies/one-plan-100-codex-runs/article/by-draft.tsv)
+
+## More from Egbe
+
+**[Egbe Marketing Skills](https://github.com/egbe-ai/marketing-skills)** — Open-source skills that help founders use AI agents to research markets, plan acquisition tests, check landing pages before sending traffic, and calculate unit economics. They work with Claude Code, Codex, and Cursor without an Egbe account.
