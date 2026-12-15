@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230" role="img" aria-labelledby="title description">
-  <title id="title">Egbe Lab</title>
+  <title id="title">Egbe Labs</title>
   <desc id="description">Studies and experiments. An illustrated trace of successive runs appears against a dotted background.</desc>
   <defs>
     <linearGradient id="cover" x2="1" y2="0" gradientUnits="objectBoundingBox">
@@ -29,7 +29,7 @@
     <rect width="1080" height="230" fill="url(#cover)"/>
     <rect width="1080" height="230" fill="url(#grid)" mask="url(#grid-mask)"/>
     <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-      <text x="54" y="130" fill="#fafaff" font-size="94" font-weight="600" letter-spacing="-5">Egbe<tspan fill="#93a0ff">.</tspan><tspan dx="13" fill="#c6cdff" font-weight="300">Lab</tspan></text>
+      <text x="54" y="130" fill="#fafaff" font-size="94" font-weight="600" letter-spacing="-5">Egbe<tspan fill="#93a0ff">.</tspan><tspan dx="13" fill="#c6cdff" font-weight="300">Labs</tspan></text>
       <text x="59" y="179" fill="#d2d5e9" font-size="30">Studies &amp; experiments</text>
     </g>
     <!-- A schematic trace, not data from a particular study. -->

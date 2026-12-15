@@ -1,4 +1,4 @@
-# ![Egbe Lab — Studies and experiments](assets/readme/egbe-lab-banner.svg)
+# ![Egbe Labs — Studies and experiments](assets/readme/egbe-lab-banner.svg)
 
 [![Egbe.ai](assets/readme/company.svg)](https://egbe.ai/)
 [![Egbe on LinkedIn](assets/readme/linkedin.svg)](https://www.linkedin.com/company/egbe-ai/)
@@ -7,7 +7,7 @@
 
 [![Browse all 101 plan snapshots](assets/readme/snapshots.svg)](studies/one-plan-100-codex-runs/data/planner-history/)
 
-At Egbe, we build tools for people who run businesses with AI agents. Here we share studies from that work, with the prompts, revision histories, and measurements behind our findings.
+At Egbe, we build tools for people who run businesses with AI agents. Egbe Labs shares studies from that work, with the prompts, revision histories, and measurements behind our findings.
 
 ## Studies
 
