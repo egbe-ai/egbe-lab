@@ -1,0 +1,28 @@
+{
+  "version": "1.1",
+  "synthetic": true,
+  "defaults": {
+    "sales": "120", "costs": "50", "buyers": "5", "reserve": "4",
+    "risk": "45", "target": "3", "setup": "5", "rate": "10",
+    "base": "media", "limit": "total"
+  },
+  "cases": [
+    {"id": "no-reserve", "change": {"reserve": "0", "setup": "0", "rate": "0"}},
+    {"id": "reserve", "change": {"setup": "0", "rate": "0"}},
+    {"id": "setup", "change": {"rate": "0"}},
+    {"id": "fee-on-ads", "change": {}},
+    {"id": "fee-on-both", "change": {"base": "both"}},
+    {"id": "daily-only", "change": {"limit": "daily"}},
+    {"id": "unknown-cap-control", "change": {"limit": "unknown"}},
+    {"id": "unknown-rate", "change": {"rate": ""}},
+    {"id": "unknown-basis", "change": {"base": "unknown"}},
+    {"id": "unknown-costs", "change": {"costs": ""}},
+    {"id": "no-buyers", "change": {"buyers": "0"}},
+    {"id": "break-even", "change": {"costs": "100"}},
+    {"id": "negative", "change": {"costs": "101"}},
+    {"id": "no-room", "change": {"setup": "29.99"}},
+    {"id": "cent-left", "change": {"setup": "29.97", "rate": "100"}},
+    {"id": "loss-bound", "change": {"risk": "20", "rate": "0"}},
+    {"id": "fractional-average", "change": {"sales": "1", "costs": "0", "buyers": "3", "reserve": "0", "target": "2", "setup": "0", "rate": "0"}}
+  ]
+}
