@@ -1,0 +1,23 @@
+{
+  "columns": ["id", "status", "cap", "ad", "fee", "spend", "slack", "next", "errorFields"],
+  "moneyUnit": "USD cents",
+  "rows": [
+    ["no-reserve", "draft", 4200, 4200, 0, 4200, 0, 4201, []],
+    ["reserve", "draft", 3000, 3000, 0, 3000, 0, 3001, []],
+    ["setup", "draft", 3000, 2500, 0, 3000, 0, 3001, []],
+    ["fee-on-ads", "draft", 3000, 2272, 228, 3000, 0, 3001, []],
+    ["fee-on-both", "draft", 3000, 2227, 273, 3000, 0, 3001, []],
+    ["daily-only", "hold", 3000, 2272, 228, 3000, 0, 3001, []],
+    ["unknown-cap-control", "hold", 3000, 2272, 228, 3000, 0, 3001, []],
+    ["unknown-rate", "missing", 3000, null, null, null, null, null, ["rate"]],
+    ["unknown-basis", "missing", 3000, null, null, null, null, null, ["base"]],
+    ["unknown-costs", "missing", null, null, null, null, null, null, ["costs"]],
+    ["no-buyers", "missing", null, null, null, null, null, null, ["buyers"]],
+    ["break-even", "zero", 0, null, null, null, null, null, []],
+    ["negative", "zero", 0, null, null, null, null, null, []],
+    ["no-room", "exhausted", 3000, null, null, null, null, null, []],
+    ["cent-left", "draft", 3000, 1, 1, 2999, 1, 3001, []],
+    ["loss-bound", "draft", 2000, 1500, 0, 2000, 0, 2001, []],
+    ["fractional-average", "draft", 66, 66, 0, 66, 0, 67, []]
+  ]
+}
